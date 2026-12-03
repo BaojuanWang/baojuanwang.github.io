@@ -398,23 +398,24 @@ body,.bio,.work-desc{color:#1d2720}
 
 
 /* Compact academic homepage, with a balanced text-first research layout. */
-.navbar{min-height:66px}
-.main{padding-top:47px;padding-bottom:34px}
-.hero{padding-bottom:35px}
-.hero .name-cn{margin:10px 0 17px}
-.hero .position{margin:0 0 13px}
-.hero .bio p{margin-bottom:10px;line-height:1.68}
-.research{padding-top:30px}
-#research>.section-title{margin-bottom:8px}
+.navbar{min-height:54px}
+.main{padding-top:30px;padding-bottom:22px}
+.hero{padding-bottom:22px}
+.hero .name-cn{margin:7px 0 11px}
+.hero .position{margin:0 0 9px}
+.hero .bio p{margin-bottom:8px;line-height:1.65}
+.hero .bio p:last-child{margin-bottom:0}
+.research{padding-top:20px}
+#research>.section-title{margin-bottom:3px}
 #research .work,
 #research .work + .work{
   display:block;
   width:100%;
   max-width:none;
-  padding:19px 0 23px;
+  padding:12px 0 14px;
   border-bottom:1px solid var(--line);
 }
-#research .work + .work{padding-top:24px;border-bottom:0}
+#research .work + .work{padding-top:14px;border-bottom:0}
 #research .work-content{
   display:grid;
   grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);
@@ -424,43 +425,43 @@ body,.bio,.work-desc{color:#1d2720}
   grid-row:auto;
 }
 #research .work-meta,#research .work-summary{min-width:0}
-#research .publication-year{margin:0 0 7px}
-#research .work-title{max-width:none;font-size:24px;line-height:1.34;margin:0 0 10px}
+#research .publication-year{margin:0 0 5px}
+#research .work-title{max-width:none;font-size:24px;line-height:1.34;margin:0 0 6px}
 #research .author-line{margin:0;line-height:1.65}
-#research .work-desc{max-width:none;margin:1px 0 11px;line-height:1.65}
+#research .work-desc{max-width:none;margin:0 0 6px;line-height:1.62}
 #research .mitigation-inline{margin:0 0 11px;line-height:1.6}
-#research .linkline{margin-top:2px}
+#research .linkline{margin-top:0}
 .publications{padding-top:21px;margin-top:4px}
 .publications .section-title,
 .additional-section .section-title,
-.awards .section-title{margin-bottom:12px}
+.awards .section-title{margin-bottom:8px}
 .paper-list li{padding:9px 0 12px}
-.additional-section,.awards{padding-top:21px;margin-top:15px}
-.info-list,.award-list{gap:7px}
-.info-row{padding-bottom:7px}
-.award-row{padding-bottom:7px}
-.footer{padding:15px 0 19px}
+.additional-section,.awards{padding-top:15px;margin-top:10px}
+.info-list,.award-list{gap:4px}
+.info-row{padding-bottom:4px}
+.award-row{padding-bottom:4px}
+.footer{padding:10px 0 12px}
 @media(max-width:840px){
-  #research .work-content{grid-template-columns:1fr;gap:12px}
+  #research .work-content{grid-template-columns:1fr;gap:8px}
   #research .work,
-  #research .work + .work{padding:19px 0 21px}
+  #research .work + .work{padding:12px 0 14px}
   #research .work-title{font-size:23px}
 }
 @media(max-width:720px){
-  .navbar{min-height:0}
-  .main{padding-top:27px;padding-bottom:25px}
-  .hero{gap:15px;padding-bottom:25px}
-  .hero .name-cn{margin:8px 0 13px}
-  .hero .position{margin-bottom:12px}
-  .hero .bio p{margin-bottom:9px}
-  .research{padding-top:24px}
-  #research>.section-title{margin-bottom:6px}
+  .navbar{min-height:0;padding-top:12px;padding-bottom:10px;gap:9px}
+  .main{padding-top:20px;padding-bottom:16px}
+  .hero{gap:11px;padding-bottom:18px}
+  .hero .name-cn{margin:6px 0 9px}
+  .hero .position{margin-bottom:8px}
+  .hero .bio p{margin-bottom:7px}
+  .research{padding-top:17px}
+  #research>.section-title{margin-bottom:3px}
   #research .work,
-  #research .work + .work{padding:16px 0 19px}
+  #research .work + .work{padding:11px 0 13px}
   #research .work-title{font-size:22px}
   #research .work-desc{line-height:1.65}
   .publications{padding-top:17px;margin-top:3px}
-  .additional-section,.awards{padding-top:17px;margin-top:12px}
+  .additional-section,.awards{padding-top:13px;margin-top:9px}
 }
 
 /* Keep featured paper titles close to standard academic heading size. */
@@ -468,12 +469,12 @@ body,.bio,.work-desc{color:#1d2720}
 @media(max-width:840px){#research .work-title{font-size:20px}}
 
 /* Journal publication within Research. */
-#research .journal-work{border-top:1px solid var(--line);margin-top:0;padding-top:17px}
-#research .journal-work-heading{font-family:Palatino,"Palatino Linotype","Book Antiqua",Georgia,serif;font-size:17px;line-height:1.4;font-weight:600;color:var(--ink);margin:0 0 7px}
+#research .journal-work{border-top:1px solid var(--line);margin-top:0;padding-top:11px}
+#research .journal-work-heading{font-family:Palatino,"Palatino Linotype","Book Antiqua",Georgia,serif;font-size:17px;line-height:1.4;font-weight:600;color:var(--ink);margin:0 0 4px}
 #research .journal-work .paper-list li{border:0;padding:2px 0 0}
 #research .journal-work .paper-list .ptitle{font-size:14px;font-weight:600;margin:0 0 3px}
 #research .journal-work .paper-list .pdetail{line-height:1.55}
-@media(max-width:720px){#research .journal-work{padding-top:14px}#research .journal-work-heading{font-size:16px}}
+@media(max-width:720px){#research .journal-work{padding-top:10px}#research .journal-work-heading{font-size:16px}}
 </style>
 </head>
 <body>
