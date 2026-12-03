@@ -9,7 +9,7 @@
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Baojuan Wang (王宝娟)</title>
 <style>
-:root{--paper:#fcfbf8;--ink:#15241f;--body:#24332d;--sub:#344941;--line:#dadfd9;--link:#174c56;--rust:#b76a53}
+:root{--paper:#ffffff;--ink:#15241f;--body:#24332d;--sub:#344941;--line:#dadfd9;--link:#174c56;--rust:#b76a53}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--paper);color:var(--body);font-family:Lato,"Avenir Next",Arial,sans-serif;-webkit-font-smoothing:antialiased;font-size:15px;line-height:1.8}
@@ -221,7 +221,7 @@ section:not(.hero){scroll-margin-top:30px}
 
 /* Revision: type scale and contrast, with findings ahead of the mitigation demo. */
 .mitigation-inline{font-size:13.7px;line-height:1.6;color:#43584f;margin:-5px 0 16px}
-:root {--paper:#fbfaf7;--ink:#182824;--body:#26342f;--sub:#405349;--line:#d5d9d3;--link:#1a4f60;}
+:root {--paper:#ffffff;--ink:#182824;--body:#26342f;--sub:#405349;--line:#d5d9d3;--link:#1a4f60;}
 body{font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:16px;line-height:1.72;letter-spacing:-.009em;color:var(--body)}
 .wordmark,.section-title,.hero-title,.work-title,.dialog-head h2,.case-sheet h3{font-family:Georgia,"Iowan Old Style","Times New Roman",serif}
 .wordmark{font-size:24px;font-weight:700}
@@ -467,13 +467,6 @@ body,.bio,.work-desc{color:#1d2720}
 #research .work-title{font-size:21px;line-height:1.37;font-weight:600}
 @media(max-width:840px){#research .work-title{font-size:20px}}
 
-/* Earlier publication lives within Research without a duplicate section. */
-#research .earlier-work{border-top:1px solid var(--line);margin-top:0;padding-top:17px}
-#research .earlier-work-heading{font-family:Palatino,"Palatino Linotype","Book Antiqua",Georgia,serif;font-size:17px;line-height:1.4;font-weight:600;color:var(--ink);margin:0 0 7px}
-#research .earlier-work .paper-list li{border:0;padding:2px 0 0}
-#research .earlier-work .paper-list .ptitle{font-size:14px;font-weight:600;margin:0 0 3px}
-#research .earlier-work .paper-list .pdetail{line-height:1.55}
-@media(max-width:720px){#research .earlier-work{padding-top:14px}#research .earlier-work-heading{font-size:16px}}
 </style>
 </head>
 <body>
@@ -484,9 +477,8 @@ body,.bio,.work-desc{color:#1d2720}
 <div class="bio"><p>I am a Ph.D. student in Computer Science at <a href="https://drexel.edu/">Drexel University</a>, where I am a member of <a href="https://www.sepalab.com/">SePAL</a> and am advised by <a href="https://zhibosun.com/">Dr. Zhibo Eric Sun</a> and co-advised by <a href="https://yue.zyueinfosec.com/">Dr. Yue Zhang</a>. Before joining Drexel, I earned my M.S. in Computer Science from <a href="https://www.cqut.edu.cn/">Chongqing University of Technology</a>, advised by <a href="https://scholar.google.com/citations?user=qysA0NoAAAAJ&amp;hl=en">Dr. Wanping Liu</a>. I earned B.S. degrees in Statistics and Computer Science from <a href="https://www.ytu.edu.cn/">Yantai University</a>.</p><p>I study how people understand security information and decide what to do with it. I am also interested in how LLMs affect learning about software vulnerabilities and how they can be used to investigate online scams.</p></div>
 </section>
 <section class="research" id="research"><h2 class="section-title">Research</h2>
-<article class="work"><div class="work-content"><div class="work-meta"><p class="publication-year">ACM CCS 2026</p><h3 class="work-title">Learning Less While Asking More: How LLM-Based Assistance Shapes Vulnerability Learning</h3><p class="author-line"><strong>Baojuan Wang</strong>, Yifan Yao, Yue Zhang, Zhibo Eric Sun</p></div><div class="work-summary"><p class="work-desc">We compared LLM chat and web search as tools for learning about software vulnerabilities in a study of 70 participants. Although participants rated the LLM as more helpful and clearer, web search was associated with larger gains in understanding vulnerability causes, runtime behavior, and security risks.</p><div class="linkline"><a href="https://dl.acm.org/doi/10.1145/3830454.3846814" rel="noopener" target="_blank">Paper</a></div></div></div></article>
+<article class="work"><div class="work-content"><div class="work-meta"><p class="publication-year">2026 ACM SIGSAC Conference on Computer and Communications Security (CCS)</p><h3 class="work-title">Learning Less While Asking More: How LLM-Based Assistance Shapes Vulnerability Learning</h3><p class="author-line"><strong>Baojuan Wang</strong>, Yifan Yao, Yue Zhang, Zhibo Eric Sun</p></div><div class="work-summary"><p class="work-desc">We compared LLM chat and web search as tools for learning about software vulnerabilities in a study of 70 participants. Although participants rated the LLM as more helpful and clearer, web search was associated with larger gains in understanding vulnerability causes, runtime behavior, and security risks.</p><div class="linkline"><a href="https://dl.acm.org/doi/10.1145/3830454.3846814" rel="noopener" target="_blank">Paper</a></div></div></div></article>
 <article class="work work--reverse"><div class="work-content"><div class="work-meta"><p class="publication-year">IEEE/ACM IWQoS 2026</p><h3 class="work-title">The Imitation Game: Using Large Language Models to Disrupt Chinese Chat-Based Cybercrime</h3><p class="author-line">Yifan Yao, <strong>Baojuan Wang</strong>, Jinhao Duan, Kaidi Xu, Chuankai Guo, Zhibo Eric Sun, Yue Zhang</p></div><div class="work-summary"><p class="work-desc">We wanted to see whether an LLM could hold a natural conversation with accounts promoting illicit services. Using LURE, we engaged 53 providers found across 98 Telegram groups. Thirty conversations continued naturally and revealed payment information, sometimes shared as images. Researchers reviewed each message before it was sent.</p><div class="linkline"><a href="https://dl.acm.org/doi/10.1109/IWQoS70441.2026.11661137" rel="noopener" target="_blank">Paper</a></div></div></div></article>
-<div class="earlier-work"><h3 class="earlier-work-heading">Earlier Work</h3><ol class="paper-list"><li><span class="year">2024</span><div><p class="ptitle">CFOA: Exploring Transferable Adversarial Examples by Content Feature Optimization with Attention Guidance</p><p class="pdetail">Wanping Liu, <strong>Baojuan Wang</strong>, Dong Huang, Haolan Luo, Ling Lu. <em>Computers &amp; Security, 142, 103882.</em> <a href="https://www.sciencedirect.com/science/article/pii/S0167404824001834" rel="noopener" target="_blank">Paper</a></p></div></li></ol></div>
 </section>
 <section class="additional-section" id="experience"><h2 class="section-title">Academic Experience</h2>
 <div class="info-list">
